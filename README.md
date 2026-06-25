@@ -1,6 +1,6 @@
 <img width="1871" height="795" alt="image" src="https://github.com/user-attachments/assets/de125bfe-cfe5-4a83-9b8b-95acf33e61a6" />
 Setup  
-First, I stored my API key and took the important elements from the page: the form, the input box, the weather display area, and the icon container.
+stored the API key and took the important elements from the page such ass  the form, the input box, the weather display area, and the icon container.
 
 Form Handling  
 When  typed a city name and hit Search, the script stops the page from reloading. It then takes the city name I entered and calls my fetchWeather function.
