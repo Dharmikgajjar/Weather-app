@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 16px;
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    font-family: 'Segoe UI', sans-serif;
+}
+.container {
+    width: 100%;
+    max-width: 520px;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    padding: 36px 28px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    color: #fff;
+    text-align: center;
+}
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 28px;
+    color: #e0f0ff;
+}
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+form input[type="text"] {
+    flex: 1;
+    padding: 12px 18px;
+    font-size: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    outline: none;
+    transition: border 0.2s;
+}
+form input[type="text"]::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+form input[type="text"]:focus {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+form button {
+    padding: 12px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: #fff;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+}
+form button:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+}
+form button:active {
+    transform: translateY(0);
+}
+.weather-data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.icon img {
+    width: 90px;
+    height: 90px;
+    filter: drop-shadow(0 0 12px rgba(79, 172, 254, 0.6));
+}
+.temp {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1;
+    margin: 10px 0 6px;
+    background: linear-gradient(135deg, #fff, #a0d8ef);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.desc {
+    font-size: 22px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.75);
+    text-transform: capitalize;
+    margin-bottom: 28px;
+}
+.details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+}
+.details div {
+    flex: 1;
+    min-width: 120px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 16px 12px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.5;
+}
